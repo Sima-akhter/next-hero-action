@@ -1,0 +1,25 @@
+{
+  "tasks": [
+    {
+      "id": 1,
+      "title": "Complete project documentation",
+      "status": "in-progress",
+      "priority": "high",
+      "due_date": "2026-04-25"
+    },
+    {
+      "id": 2,
+      "title": "Review weekly analytics",
+      "status": "pending",
+      "priority": "medium",
+      "due_date": "2026-04-22"
+    },
+    {
+      "id": 3,
+      "title": "Schedule team sync",
+      "status": "completed",
+      "priority": "low",
+      "due_date": "2026-04-20"
+    }
+  ]
+}

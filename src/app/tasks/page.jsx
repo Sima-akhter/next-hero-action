@@ -9,7 +9,7 @@ const TasksPage = async() => {
       <div>
           <h2>Tasks: {tasks.length}</h2>
 
-          <div>
+          <div className='grid grid-cols-3 gap-6 container mx-auto'>
               {
                 tasks.map(task => <TasksCard key={task.id} task={task}></TasksCard>)  
               }
